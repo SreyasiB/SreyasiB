@@ -104,20 +104,3 @@ Built workflow‑driven automated incident response that automatically:
 Designed a production pipeline to ingest **GCP Service Health & outage events** into Datadog.
 
 ✅ **Outcome:** Enabled engineers to correlate **cloud provider issues** with internal system anomalies — all in one dashboard.
-
-
----
-
-## 📫 Let’s Connect
-
-<p align="left">
-  <a href="https://linkedin.com/in/sreyasibhattacharya">
-    <img src="https://img.shields.io/badge/LinkedIn-Sreyasi_Bhattacharya-0077B5?style=flat&logo=linkedin" />
-  </a>
-  <a href="https://sreyasibhattacharya.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-sreyasibhattacharya.github.io-4F9CF9?style=flat&logo=github" />
-  </a>
-  <a href="mailto:bhattacharyasreyasi974@gmail.com">
-    <img src="https://img.shields.io/badge/Email-bhattacharyasreyasi974@gmail.com-EA4335?style=flat&logo=gmail" />
-  </a>
-</p>
