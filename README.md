@@ -88,7 +88,7 @@ Currently at **LTM**, I act as the **Technical Lead** for observability and moni
 ## 🚀 Featured Projects
 
 ### 📬 Automated Incident Response
-**Tech:** Datadog Workflows · Datadog Case Management · Datadog-Slack Integration · Datadog-Jira Integration  
+**Tech:** Datadog Workflows · Datadog-Slack Integration · Datadog-Jira Integration  
 
 Built workflow‑driven automated incident response that automatically: 
 - Creates Jira ticket and posts to slack threads.
