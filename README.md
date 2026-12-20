@@ -1,6 +1,6 @@
 <!-- Profile Header -->
 <h1 align="center">Hey there, I'm Sreyasi 👋</h1>
-<h3 align="center">Senior Observability Engineer · Acting Technical Lead · Kolkata, India </h3>
+<h3 align="center"> Lead Observability Engineer · Technical Lead · Kolkata, India </h3>
 
 <p align="center">
   <em>You can't fix what you can't see.</em>
@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/PagerDuty-06AC38?style=flat&logo=pagerduty&logoColor=white"/>
   
 <p align="center">
-  <em> 💼 Open to Senior Observability Engineer, Monitoring Specialist, and SRE roles.</em>
+  <em> 💼 Open to Lead Observability Engineer, Monitoring Specialist, and SRE roles.</em>
 </p>
 
 </p>
@@ -26,14 +26,15 @@
 
 I specialise in **end‑to‑end observability** for large-scale, cloud‑native systems running on **Google Kubernetes Engine (GKE)**.
 
-My focus is on:
+#### My focus is on:
 - Making distributed systems transparent, reliable, and self‑healing.  
 - Minimizing customer impact by proactive monitoring & fast incident triaging. 
 - Maintaining & optimizing observability platform for consistent visibility across production systems.
 - Reducing Operational overhead by automating repetitive manual tasks. 
 
-Currently at **LTM**, I act as the **Technical Lead** for observability and monitoring, owning the complete **Datadog platform** for **120+ production microservices** on GCP.
-
+##### Experience:
+- **Technical Lead @Innominds** (Current): Driving observability engineering, automated remediation, and platform reliability across distributed cloud environments.
+- **Sr. Engineer-Cloud & Infra @LTM** (Ex): I led observability and monitoring initiatives, owning the end-to-end Datadog platform for 120+ production microservices on GCP
 > 🧭 **Ownership:** APM, Synthetic Monitoring, Metrics, Logs, Events, Monitors & Dashboards, RUM, SLOs, and Datadog Workflows.
 
 ---
